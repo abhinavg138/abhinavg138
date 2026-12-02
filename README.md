@@ -6,7 +6,7 @@
 
 I build end-to-end software prototypes across **applied AI/ML pipelines**, **deterministic decision-support platforms**, and **mobile/web applications** — pairing testable backend engines with responsive interfaces and live deployments.
 
-**2nd Year, BCA Student @ JIMS, Rohini Sec - 5** · **Delhi** · Focused on **Smart India Hackathon (SIH)**, applied AI/ML engineering, and production-minded prototypes.
+**2nd Year, BCA Student @ JIMS, Rohini Sec - 5** · **Delhi** · Focused on **Hackathons**, applied AI/ML engineering, and production-minded prototypes.
 
 ---
 
